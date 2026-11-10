@@ -4,6 +4,7 @@
     "conference": "UIST 2026 Posters",
     "workshop": "UIST 2026 Posters",
     "authors": [{ "name": "DaEun Choi" }, { "name": "Daniel Lee" }],
+    "arxiv": "https://arxiv.org/abs/2611.07851v1",
     "toappear": true
   },
   {

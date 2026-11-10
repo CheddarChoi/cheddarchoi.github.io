@@ -19,7 +19,7 @@ const Footer = (props) => {
             </a>
           </div>
           <div className="col-4 text-end">
-            <div>Last Updated: Oct 31, 2026</div>
+            <div>Last Updated: Nov 10, 2026</div>
           </div>
         </div>
       </div>
