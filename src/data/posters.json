@@ -1,14 +1,16 @@
 [
   {
     "title": "Tasteply: Externalizing Stable and Situational Preference as Manipulable Spatial Objects",
+    "url": "https://dl.acm.org/doi/10.1145/3830397.3841842",
     "conference": "UIST 2026 Posters",
     "workshop": "UIST 2026 Posters",
     "authors": [{ "name": "DaEun Choi" }, { "name": "Daniel Lee" }],
     "arxiv": "https://arxiv.org/abs/2611.07851v1",
-    "toappear": true
+    "toappear": false
   },
   {
     "title": "CORAL: Continually Learning Generative Interfaces from Collective User Interactions",
+    "url": "https://dl.acm.org/doi/10.1145/3830397.3841894",
     "conference": "UIST 2026 Posters",
     "workshop": "UIST 2026 Posters",
     "authors": [
@@ -17,7 +19,7 @@
       { "name": "Hyewon Lee", "url": "https://hyewon.me/" },
       { "name": "Haijun Xia", "url": "https://haijunxia.ucsd.edu/" }
     ],
-    "toappear": true
+    "toappear": false
   },
   {
     "title": "Supporting Design Reasoning in AI-assisted Interface Prototyping for HCI Research",
