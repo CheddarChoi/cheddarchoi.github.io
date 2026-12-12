@@ -17,7 +17,7 @@ function Publications() {
     if (!authors || authors.length === 0) return false;
     
     // Check if DaEun Choi is the first author
-    const firstAuthorName = authors[0].name;
+    const firstAuthorName = authors[0].name || "";
     if (firstAuthorName.includes("DaEun Choi")) {
       return true;
     }
@@ -26,7 +26,7 @@ function Publications() {
     // Co-first authors are typically listed with "*" and appear early in the author list
     const hasCoFirstAuthor = authors.some((author, index) => {
       // Check if this author is DaEun Choi with * (co-first author)
-      if (author.name.includes("DaEun Choi") && author.name.includes("*")) {
+      if (author.name?.includes("DaEun Choi") && author.name.includes("*")) {
         // Also check if the first author has * (indicating co-first authorship)
         return firstAuthorName.includes("*");
       }
@@ -104,26 +104,27 @@ function Publications() {
             )}
           </div>
         </div>
-        <div className="mb-4">
-          <h3 className="m-0">Preprints</h3>
-          <div className="publications-list">
-            {displayedPreprints.length > 0 ? (
-              displayedPreprints.map((pub) => {
-                const isVisible = filteredPreprints.some((p) => p.title === pub.title);
-                return (
-                  <div
-                    key={pub.title}
-                    className={`publication-item ${isVisible ? "entering" : "exiting"}`}
-                  >
-                    <PublicationEntry publication={pub} />
-                  </div>
-                );
-              })
-            ) : filteredPreprints.length > 0 ? null : (
-              <p className="text-muted mt-2">No preprints found.</p>
-            )}
+        {/* Hide the whole section when there are no preprints to show (after the exit animation). */}
+        {(displayedPreprints.length > 0 || filteredPreprints.length > 0) && (
+          <div className="mb-4">
+            <h3 className="m-0">Preprints</h3>
+            <div className="publications-list">
+              {displayedPreprints.length > 0 ? (
+                displayedPreprints.map((pub) => {
+                  const isVisible = filteredPreprints.some((p) => p.title === pub.title);
+                  return (
+                    <div
+                      key={pub.title}
+                      className={`publication-item ${isVisible ? "entering" : "exiting"}`}
+                    >
+                      <PublicationEntry publication={pub} />
+                    </div>
+                  );
+                })
+              ) : null}
+            </div>
           </div>
-        </div>
+        )}
         <div className="mb-4">
           <h3 className="m-0">Posters, Demos, Workshop Papers</h3>
           <div className="publications-list">

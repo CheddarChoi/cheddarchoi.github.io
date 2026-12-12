@@ -218,6 +218,23 @@ const ICONS = {
       <Sparkle x={52} y={10} r={6} fill={O} />
     </>
   ),
+  genui: () => (
+    <>
+      <g transform="translate(29 30) scale(1.1) translate(-29 -30)">
+        <rect x="6" y="14" width="46" height="40" rx="4" fill={C} />
+        <path d="M6 22 H52" />
+        <circle cx="11.5" cy="18" r="1.3" fill={INK} strokeWidth="0" />
+        <circle cx="15.5" cy="18" r="1.3" fill={INK} strokeWidth="0" />
+        <circle cx="19.5" cy="18" r="1.3" fill={INK} strokeWidth="0" />
+        <rect x="11" y="27" width="16" height="11" rx="1.5" fill={B} />
+        <rect x="11" y="42" width="36" height="7" rx="1.5" fill={B} />
+        <rect x="31" y="27" width="16" height="11" rx="1.5" strokeWidth="2" strokeDasharray="3 3" />
+        <g transform="rotate(10 39 13)">
+          <rect x="31" y="7" width="16" height="11" rx="1.5" fill={O} />
+        </g>
+      </g>
+    </>
+  ),
 };
 
 const RULES = [
@@ -229,7 +246,7 @@ const RULES = [
   ["CreativeConnect", "creativeconnect"],
   ["GenQuery", "genquery"],
   ["Demystifying Tacit", "tacit"],
-  ["Surch", "surch"],
+  ["Surch", "roboticvideo"],
   ["Stylette", "stylette"],
   ["Reflect, not Regret", "regret"],
   ["Supporting Design Reasoning", "prototrace"],
@@ -241,6 +258,7 @@ const RULES = [
   ["Tasteply", "tasteply"],
   ["CORAL", "coral"],
   ["When to Hand Off", "cleo"],
+  ["Generative User Interfaces", "genui"],
 ];
 
 

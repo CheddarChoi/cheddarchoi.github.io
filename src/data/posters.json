@@ -36,20 +36,6 @@
     "pdf": "https://gracekim.me/docs/ProtoTrace.pdf"
   },
   {
-    "title": "IdeaBlocks: Expressing and Reusing Exploratory Intents for Design Exploration with Generative AI",
-    "url": "https://dl.acm.org/doi/10.1145/3746058.3759001",
-    "conference": "UIST 2025 Demos",
-    "workshop": "UIST 2025 Demos",
-    "authors": [
-      { "name": "DaEun Choi" },
-      { "name": "Kihoon Son", "url": "https://kihoon-son.github.io/" },
-      { "name": "Jaesang Yu", "url": "https://www.jaesangyu.com/" },
-      { "name": "Hyunjoon Jung", "url": "https://www.linkedin.com/in/hyunvincero/" },
-      { "name": "Juho Kim", "url": "https://juhokim.com/" }
-    ],
-    "toappear": false
-  },
-  {
     "title": "ThematicPlane: Bridging Tacit User Intent and Latent Spaces for Image Generation",
     "url": "https://dl.acm.org/doi/10.1145/3746058.3758376",
     "conference": "UIST 2025 Posters",

@@ -29,7 +29,8 @@
     "toappear": false,
     "award": "Honorable Mention Award",
     "arxiv": "https://arxiv.org/abs/2507.22163",
-    "website": "https://ideablocks.kixlab.org"
+    "website": "https://ideablocks.kixlab.org",
+    "links": [{ "text": "UIST 2025 Demo", "href": "https://dl.acm.org/doi/10.1145/3746058.3759001" }]
   },
   {
     "title": "ClearFairy: Capturing Creative Workflows through Decision Structuring, In-Situ Questioning, and Rationale Inference",

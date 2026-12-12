@@ -48,6 +48,10 @@ div.pub-venue {
   }
 }
 
+span.pub-omitted {
+  cursor: help;
+}
+
 span.my-name {
   font-weight: 700;
   text-decoration: wavy underline #ffc651;

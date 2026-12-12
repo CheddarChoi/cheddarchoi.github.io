@@ -36,10 +36,15 @@ const ABOUT = {
 
 const esc = (s) =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const authors = (p) => (p.authors || []).map((a) => a.name).join(", ");
+const authors = (p) => {
+  const list = p.authors || [];
+  return list
+    .map((a, i) => (a.omitted ? (i === list.length - 1 ? `and ${a.omitted} others` : "…") : a.name))
+    .join(", ");
+};
 const venue = (p) => `${p.conference}${p.toappear ? " (to appear)" : ""}`;
 const extraLinks = (p) =>
-  [["Paper", p.url], ["PDF", p.pdf], ["arXiv", p.arxiv], ["Website", p.website], ["Video", p.video]].filter(
+  [["Paper", p.url], ["PDF", p.pdf], ["arXiv", p.arxiv], ["Website", p.website], ["Video", p.video], ...(p.links || []).map((l) => [l.text, l.href])].filter(
     ([, u]) => u
   );
 

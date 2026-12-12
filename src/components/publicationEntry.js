@@ -47,19 +47,34 @@ function PublicationEntry({ publication }) {
           </div>
 
           <div className="pub-name pb-1">
-            {publication.authors.map((author, i) => (
-              <>
-                {author.url ? (
-                  <a href={author.url}>{author.name}</a>
-                ) : (
-                  <span className={author.name.includes("DaEun Choi") ? "my-name" : ""}>
-                    {author.name}
+            {publication.authors.map((author, i) => {
+              const isLast = i === publication.authors.length - 1;
+              // { "omitted": N } stands in for N authors left out of long author lists.
+              if (author.omitted) {
+                const label = `${author.omitted} more author${author.omitted > 1 ? "s" : ""}`;
+                return isLast ? (
+                  <span key={i} className="pub-omitted" title={label}>
+                    and {author.omitted} others
                   </span>
-                )}
-
-                {i !== publication.authors.length - 1 && ", "}
-              </>
-            ))}
+                ) : (
+                  <span key={i}>
+                    <span className="pub-omitted" title={label}>…</span>,{" "}
+                  </span>
+                );
+              }
+              return (
+                <span key={i}>
+                  {author.url ? (
+                    <a href={author.url}>{author.name}</a>
+                  ) : (
+                    <span className={author.name.includes("DaEun Choi") ? "my-name" : ""}>
+                      {author.name}
+                    </span>
+                  )}
+                  {!isLast && ", "}
+                </span>
+              );
+            })}
           </div>
         </div>
         <div className="pub-detail pub-venue">
@@ -92,6 +107,10 @@ function PublicationEntry({ publication }) {
         {publication.video && (
           <PublicationButton href={publication.video} type="video" icon="bi bi-camera-video-fill" text="Video" />
         )}
+        {/* Extra links, e.g. a demo version of the same paper: "links": [{ "text": "...", "href": "..." }] */}
+        {publication.links?.map((link) => (
+          <PublicationButton key={link.href} href={link.href} type="doi" text={link.text} />
+        ))}
       </div>
     </div>
   );

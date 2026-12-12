@@ -1,5 +1,20 @@
 [
   {
+    "title": "Generative User Interfaces: A Definition and Design Space",
+    "conference": "Arxiv",
+    "authors": [
+      { "name": "Katja Pott*", "url": "https://www.bfh.ch/en/katja-pott" },
+      { "name": "Eunhye Kim*", "url": "https://gracekim.me/" },
+      { "name": "Chenyang Wang", "url": "https://www.bfh.ch/en/chenyang-wang" },
+      { "name": "Thiemo Wambsganss", "url": "https://thiemowa.github.io/" },
+      { "name": "Juho Kim", "url": "https://juhokim.com/" },
+      { "omitted": 5 },
+      { "name": "DaEun Choi" },
+      { "omitted": 40 }
+    ],
+    "arxiv": "https://arxiv.org/abs/2612.10732"
+  },
+  {
     "title": "\"When to Hand Off, When to Work Together\": Expanding Human-Agent Co-Creative Collaboration through Concurrent Interaction",
     "conference": "Arxiv",
     "authors": [
